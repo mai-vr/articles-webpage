@@ -11,7 +11,7 @@ const CreateArticle = () => {
 
     const handleChangeArticle = (e) => {
         const { name, value } = e.target
-        setArticleInput({ ...articleInput, [name]: value.toLowerCase() })
+        setArticleInput({ ...articleInput, [name]: value.toLowerCase() }) // Save the values of the article written by the user.
     }
 
     const handleSubmitCreate = async (e) => {

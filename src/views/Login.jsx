@@ -12,19 +12,19 @@ const Login = () => {
 
     const handleChange = (e) => {
         const { name, value } = e.target
-        setUserInput({ ...userInput, [name]: value })
+        setUserInput({ ...userInput, [name]: value }) // It saves the user´s data to compare it with the values on the data base.
     }
 
     const handleSubmitForm = async (e) => {
         e.preventDefault()
         try {
-            const data = await login(userInput)
+            const data = await login(userInput) // Function in the authContext that connects that sends the data to the Data Base.
 
             if (data?.success) {
                 setResult(true)
                 navigate('/')
             } else {
-                setResult(false)
+                setResult(false) // A variable to show a message if something gone wrong.
             }
 
         } catch (error) {
@@ -60,7 +60,7 @@ const Login = () => {
             </form>
             <p className="login-result">
                 {
-                    result === true && 'Login successfully'
+                    result === false && 'Login gone wrong'
                 }
             </p>
             <img src="/assets/loginAnimation.png" alt="Login illustration of a man reading." />

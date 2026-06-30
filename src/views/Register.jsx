@@ -12,7 +12,7 @@ const Register = () => {
 
     const handleChangeRegister = (e) => {
         const { name, value } = e.target
-        setUserInput({ ...userInput, [name]: value })
+        setUserInput({ ...userInput, [name]: value }) // It saves the user´s data to send it to the data base.
     }
 
     const handleSubmitRegister = async (e) => {

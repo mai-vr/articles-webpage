@@ -11,14 +11,14 @@ const ArticleContext = createContext()
 
 const ArticleProvider = ({ children }) => {
 
-    const [articles, setArticles] = useState([])
-    const [oneArticle, setOneArticle] = useState(null)
+    const [articles, setArticles] = useState([]) // Stores the list of articles provided by the API.
+    const [oneArticle, setOneArticle] = useState(null) // Stores the currently selected article.
 
-    const getArticles = async (queryParams) => {
+    const getArticles = async (queryParams) => { // It optionally acepts query params that will be sent to the API to fetch the correct data.
         try {
             const data = await getArticlesApi(queryParams)
             if (data.success) {
-                setArticles(data.data)
+                setArticles(data.data) // If the request was successfull, 'articles' will contain the array of articles on the data base.
                 return data
             }
             return null
@@ -40,7 +40,7 @@ const ArticleProvider = ({ children }) => {
         }
     }
 
-    const deleteArticle = async (id) => {
+    const deleteArticle = async (id) => {  // Returns a boolean value indicating success or failure.
         try {
             const data = await deleteArticleApi(id)
             if (data.success) {
@@ -52,11 +52,11 @@ const ArticleProvider = ({ children }) => {
         }
     }
 
-    const createArticle = async (newArticleData) => {
+    const createArticle = async (newArticleData) => { // Connects with the API and sends the data that the user wrote to create a new article.
         try {
             const data = await createArticleApi(newArticleData)
             if (data.success) {
-                return true
+                return true // Returns true if the operation was successful.
             }
             return false
         } catch (error) {
@@ -68,7 +68,7 @@ const ArticleProvider = ({ children }) => {
         try {
             const data = await updateArticleApi(id, newValues)
             if (data.success) {
-                return data.data
+                return data.data // Returns the updated article object on success.
             }
             return false
         } catch (error) {

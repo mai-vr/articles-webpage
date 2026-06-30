@@ -17,17 +17,17 @@ const Article = () => {
     }, [id])
 
     useEffect(() => {
-        oneArticle && setNewValues(oneArticle) // NewVlues has the same data as oneArticle but it can be modified.
+        oneArticle && setNewValues(oneArticle) // NewValues has the same data as oneArticle but this can be modified.
     }, [oneArticle])
 
     const handleClickDelete = async () => {
         await deleteArticle(id)
-        navigate('/')
+        navigate('/') // After deleting an article the user is redirected to home.
     }
 
     const handleChangeUpdate = (e) => {
         const { name, value } = e.target
-        setNewValues({ ...newValues, [name]: value })
+        setNewValues({ ...newValues, [name]: value }) // NewValues has the values of the original article but modifies them.
     }
 
     const handleSubmitUpdate = async (e) => {
@@ -35,8 +35,8 @@ const Article = () => {
         try {
             const data = await updateArticle(id, newValues)
             if (data) {
-                setOneArticle(data)
-                setUpdate(false)
+                setOneArticle(data) // The article shown must have the new values (updated values).
+                setUpdate(false) // A boolean variable to control if in the user will see the info of the article or the inputs to change the fields.
             } else {
                 setUpdate(true)
             }
