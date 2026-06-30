@@ -57,7 +57,7 @@ const Register = () => {
                 </button>
                 <p>
                     {
-                        isSucess && 'User registered successfully'
+                        isSucess === false && 'Some fields are incorrect'
                     }
                 </p>
 
