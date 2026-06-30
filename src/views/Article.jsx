@@ -1,6 +1,7 @@
 import { useContext, useEffect, useState } from "react"
 import { ArticleContext } from "../context/ArticleContext"
 import { useNavigate, useParams } from "react-router-dom"
+import { Header } from '../components/Header'
 import '../styles/article.css'
 
 const Article = () => {
@@ -46,6 +47,7 @@ const Article = () => {
 
     return (
         <section className="article">
+            <Header />
             {
                 oneArticle ? update ? <div className="article-update">
                     <form onSubmit={handleSubmitUpdate}>
