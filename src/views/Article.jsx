@@ -46,57 +46,60 @@ const Article = () => {
     }
 
     return (
-        <section className="article">
+        <>
             <Header />
-            {
-                oneArticle ? update ? <div className="article-update">
-                    <form onSubmit={handleSubmitUpdate}>
-                        <label htmlFor="title">Title</label>
-                        <input type="text" name="title" placeholder="Type the title..." value={newValues.title} onChange={handleChangeUpdate} />
-                        <label htmlFor="subtitle">Subtitle</label>
-                        <input type="text" name="subtitle" placeholder="Type the subtitle..." value={newValues.subtitle} onChange={handleChangeUpdate} />
-                        <label htmlFor="category">Category (optional)</label>
-                        <input type="text" name="category" placeholder="Type the category..." value={newValues.category} onChange={handleChangeUpdate} />
-                        <label htmlFor="text">Text</label>
-                        <textarea type="text" name="text" placeholder="Type the text..." value={newValues.text} onChange={handleChangeUpdate} />
-                        <button>
-                            Update
-                        </button>
-                    </form>
-                </div> :
-                    <section className="edit-article">
-                        <div className="one-article">
-                            <p className="one-article-category">
-                                {oneArticle.category}
-                            </p>
-                            <h2 className="one-article-title">
-                                {oneArticle.title}
-                            </h2>
-                            <p className="one-article-subtitle">
-                                {oneArticle.subtitle}
-                            </p>
-                            <p className="one-article-text">
-                                {oneArticle.text}
-                            </p>
-                            <p className="one-article-date">
-                                {new Date(oneArticle.createdAt).toLocaleDateString('es-AR')}
-                            </p>
-                        </div>
-                        <div className="article-options">
-                            <button className="article-delete-btn" onClick={handleClickDelete}>
-                                Delete
-                            </button>
-                            <button onClick={() => setUpdate(true)}>
+            <section className="article">
+                {
+                    oneArticle ? update ? <div className="article-update">
+                        <form onSubmit={handleSubmitUpdate}>
+                            <label htmlFor="title">Title</label>
+                            <input type="text" name="title" placeholder="Type the title..." value={newValues.title} onChange={handleChangeUpdate} />
+                            <label htmlFor="subtitle">Subtitle</label>
+                            <input type="text" name="subtitle" placeholder="Type the subtitle..." value={newValues.subtitle} onChange={handleChangeUpdate} />
+                            <label htmlFor="category">Category (optional)</label>
+                            <input type="text" name="category" placeholder="Type the category..." value={newValues.category} onChange={handleChangeUpdate} />
+                            <label htmlFor="text">Text</label>
+                            <textarea type="text" name="text" placeholder="Type the text..." value={newValues.text} onChange={handleChangeUpdate} />
+                            <button>
                                 Update
                             </button>
-                        </div>
-                    </section>
-                    :
-                    <p className="article-error">
-                        Error with this article
-                    </p>
-            }
-        </section>
+                        </form>
+                    </div> :
+                        <section className="edit-article">
+                            <div className="one-article">
+                                <p className="one-article-category">
+                                    {oneArticle.category}
+                                </p>
+                                <h2 className="one-article-title">
+                                    {oneArticle.title}
+                                </h2>
+                                <p className="one-article-subtitle">
+                                    {oneArticle.subtitle}
+                                </p>
+                                <p className="one-article-text">
+                                    {oneArticle.text}
+                                </p>
+                                <p className="one-article-date">
+                                    {new Date(oneArticle.createdAt).toLocaleDateString('es-AR')}
+                                </p>
+                            </div>
+                            <div className="article-options">
+                                <button className="article-delete-btn" onClick={handleClickDelete}>
+                                    Delete
+                                </button>
+                                <button onClick={() => setUpdate(true)}>
+                                    Update
+                                </button>
+                            </div>
+                        </section>
+                        :
+                        <p className="article-error">
+                            Error with this article
+                        </p>
+                }
+            </section>
+        </>
+
     )
 }
 
