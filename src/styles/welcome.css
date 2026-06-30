@@ -1,0 +1,98 @@
+.welcome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    min-height: 90vh;
+    padding: 4rem 8%;
+}
+
+.welcome-description {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 540px;
+}
+
+.welcome-text {
+    font-family: var(--title-font);
+    color: var(--secondary-color);
+    opacity: 0.75;
+}
+
+.welcome-brand-title {
+    font-family: var(--title-font);
+    font-weight: 700;
+    font-size: 5rem;
+    line-height: 1;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.welcome-subtitle {
+    color: var(--secondary-color);
+    opacity: 0.75;
+    margin-bottom: 2rem;
+}
+
+.welcome-btn {
+    display: flex;
+    gap: 1rem;
+}
+
+.welcome-description button {
+    font-family: var(--text-font);
+    font-size: 1rem;
+    padding: 0.5rem 2rem;
+    border-radius: 3rem;
+    border: 2px solid var(--secondary-color);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.welcome-description .welcome-login-btn {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.welcome-description .welcome-register-btn:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+.welcome-description .welcome-login-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+.welcome-brand-logo {
+    max-width: 480px;
+    width: 45%;
+    height: auto;
+    object-fit: contain;
+}
+
+@media (max-width: 900px) {
+    .welcome {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 3rem 6%;
+        min-height: auto;
+    }
+
+    .welcome-description {
+        align-items: center;
+        max-width: 100%;
+    }
+
+    .welcome-brand-title {
+        font-size: 3.25rem;
+    }
+
+    .welcome-brand-logo {
+        width: 70%;
+        max-width: 320px;
+    }
+}

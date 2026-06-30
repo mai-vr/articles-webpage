@@ -1,0 +1,112 @@
+.create-article {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    min-height: 90vh;
+    padding: 4rem 8%;
+}
+
+.create-article-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    max-width: 600px;
+}
+
+.create-article-welcome {
+    font-family: var(--title-font);
+    color: var(--secondary-color);
+    margin-bottom: 0.75rem;
+}
+
+.create-article-welcome-text {
+    color: var(--secondary-color);
+    opacity: 0.7;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+
+.create-article-welcome-img {
+    max-width: 200px;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.create-article form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    width: 100%;
+    max-width: 540px;
+}
+
+.create-article form label {
+    font-family: var(--title-font);
+    font-size: 1.5rem;
+    color: var(--secondary-color);
+    margin-top: 1.75rem;
+}
+
+.create-article form input,
+.create-article form textarea {
+    font-family: var(--text-font);
+    font-size: 1.05rem;
+    padding: 0.6rem 0.1rem;
+    border: none;
+    border-bottom: 2px solid var(--secondary-color);
+    border-radius: 0;
+    background-color: transparent;
+    color: var(--secondary-color);
+    transition: all 0.2s ease;
+}
+
+.create-article form input:focus {
+    outline: none;
+    border-bottom-color: var(--secondary-color);
+    padding-left: 0.5rem;
+}
+
+.create-article form input::placeholder,
+.create-article form textarea::placeholder {
+    color: var(--secondary-color);
+    opacity: 0.5;
+}
+
+.create-article form textarea {
+    min-height: 140px;
+}
+
+.create-article form button {
+    font-family: var(--text-font);
+    font-size: 1rem;
+    padding: 0.5rem 2.25rem;
+    border-radius: 3rem;
+    border: 2px solid var(--secondary-color);
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    cursor: pointer;
+    margin-top: 2rem;
+    align-self: flex-start;
+    transition: all 0.2s ease;
+}
+
+.create-article form button:hover {
+    background-color: #1a1a1a;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+    .create-article {
+        padding: 3rem 6%;
+        min-height: auto;
+    }
+
+    .create-article form {
+        padding: 2rem;
+    }
+}

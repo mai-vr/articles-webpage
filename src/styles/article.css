@@ -1,0 +1,184 @@
+.article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 6rem;
+    min-height: 100vh;
+    background-color: var(--primary-color);
+}
+
+.article .article-error {
+    text-align: center;
+    color: var(--secondary-color);
+    opacity: 0.6;
+    margin: auto;
+}
+
+.edit-article {
+    width: 100%;
+    /* max-width: 720px; */
+    padding: 0 6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.one-article {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    gap: 1rem;
+}
+
+.one-article-category {
+    display: inline-block;
+    width: fit-content;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 0.3rem 0.85rem;
+    border-radius: 3rem;
+    /* background-color: var(--secondary-color); */
+    border: 1.5px solid var(--secondary-color);
+    color: var(--secondary-color);
+}
+
+.one-article-title {
+    font-family: var(--title-font);
+    font-size: 3.5rem;
+    line-height: 1.15;
+    color: var(--secondary-color);
+}
+
+.one-article-subtitle {
+    font-size: 1.25rem;
+    color: var(--secondary-color);
+    opacity: 0.75;
+}
+
+.one-article-date {
+    font-size: 0.9rem;
+    color: var(--secondary-color);
+    opacity: 0.65;
+    /* padding-bottom: 1rem; */
+    margin-top: 3rem;
+}
+
+.one-article-text {
+    font-size: 1.05rem;
+    color: var(--secondary-color);
+    line-height: 1.9;
+    white-space: pre-line;
+}
+
+.article-options {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-start;
+    padding-top: 1rem;
+    border-top: 1px solid var(--secondary-color);
+}
+
+.article-options button {
+    font-family: var(--text-font);
+    font-size: 1rem;
+    padding: 0.5rem 1.5rem;
+    border-radius: 3rem;
+    border: 1.5px solid var(--secondary-color);
+    background-color: transparent;
+    color: var(--secondary-color);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.article-options .article-delete-btn {
+    border-color: #c0392b;
+    color: #c0392b;
+}
+
+.article-options .article-delete-btn:hover {
+    background-color: #c0392b;
+    color: var(--primary-color);
+}
+
+.article-options button:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+/* Update section. */
+.article .article-update {
+    width: 100%;
+    max-width: 560px;
+}
+
+.article form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: 2.5rem;
+}
+
+.article form label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--secondary-color);
+    margin-top: 0.75rem;
+}
+
+.article form input,
+.article form textarea {
+    font-family: var(--text-font);
+    font-size: 1.05rem;
+    padding: 0.6rem 0.1rem;
+    border: none;
+    border-bottom: 2px solid var(--secondary-color);
+    border-radius: 0;
+    background-color: transparent;
+    color: var(--secondary-color);
+    transition: all 0.2s ease;
+}
+
+.article form input:focus {
+    outline: none;
+    border-color: var(--secondary-color);
+}
+
+.article form input::placeholder {
+    color: var(--secondary-color);
+}
+
+.article form button {
+    font-family: var(--text-font);
+    font-size: 1rem;
+    padding: 0.5rem 2.25rem;
+    border-radius: 3rem;
+    border: 2px solid var(--secondary-color);
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    cursor: pointer;
+    margin-top: 1.5rem;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.article form button:hover {
+    background-color: #1a1a1a;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+
+    .one-article,
+    .article form {
+        padding: 1.75rem;
+    }
+
+    .article-options {
+        justify-content: stretch;
+    }
+
+    .article-options button {
+        flex: 1;
+    }
+}

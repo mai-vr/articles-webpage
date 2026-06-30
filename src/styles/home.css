@@ -1,0 +1,23 @@
+.home-welcome {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem;
+}
+
+.home-welcome-title {
+    font-family: var(--title-font);
+    font-size: 5rem;
+    /* margin-bottom: 0; */
+}
+
+.home-welcome-text {
+    font-size: 1.25rem;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.home-welcome-img {
+    width: 20rem;
+}
