@@ -1,16 +1,36 @@
-# React + Vite
+# Articles.com
+Página web donde usuarios pueden registrarse o iniciar sesión y generar o leer ensayos. Proyecto desarrollado en React con consumo de una API Rest generada con node js y express js.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Sobre la app
+Posee opcion de inicio de sesión o registro en caso de que el usuario no tenga una cuenta. Para agilizar este paso
+se puede ingresar con las siguientes credenciales para comenzar a utilizar la página:
+> Email: maria@gmail.com
+> Contraseña: pepe123
 
-Currently, two official plugins are available:
+En el home el usuario accede a una vista previa de todos sus artículos pudiendo clickear en cualquiera para leerlo.
+Una vez seleccionado el ensayo puede actualizarlo o eliminarlo si lo desea.
+Solo el usuario que haya creado el artículo o el administrador podrá acceder a estas funcionalidades.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologías utilizadas
+- HTML - Maquetación del sitio web.
+- CSS - Estilos para cada componente.
+- JavaScript - Lógica interna y manipulación de datos.
+- React - Uso de estados y funciones globales, desarrollo de interfaces dinámicas.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Instalación
+Para ejecutar el proyecto de manera local es necesario primero clonar el respositorio:
+```
+git clone https://github.com/mai-vr/proyecto-final-frontend.git
+```
+Luego, ingresar a la carpeta del archivo con:
+```
+cd proyecto-final-frontend
+```
+Despues es necesario instalar las dependencias con:
+```
+npm install
+```
+Por último ejecutar el proyecto en el navegador:
+```
+npm run dev
+```
